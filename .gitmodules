@@ -1,0 +1,6 @@
+[submodule "vendor/libosmium"]
+	path = vendor/libosmium
+	url = https://github.com/osmcode/libosmium.git
+[submodule "vendor/protozero"]
+	path = vendor/protozero
+	url = https://github.com/mapbox/protozero.git

@@ -1,0 +1,9 @@
+-std=c++23
+-Wall
+-Wextra
+-Werror
+-O3
+-I../vendor/libosmium/include
+-I../vendor/protozero/include
+-lz
+-pthread
